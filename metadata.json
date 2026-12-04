@@ -1,0 +1,6 @@
+{
+  "name": "Tide & Horizon",
+  "description": "A serene minimalist sunset fishing and aquarium game with offline progression, day-night cycles, and equipment upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
